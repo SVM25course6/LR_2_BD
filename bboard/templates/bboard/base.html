@@ -17,8 +17,8 @@
                 <h1>Объявления</h1>
             </div>
             <nav class="main-nav">
-                <a href="{% url 'index' %}" class="nav-link"><i class="fas fa-home"></i> Главная</a>
-                <a href="{% url 'add' %}" class="nav-link add-btn"><i class="fas fa-plus-circle"></i> Добавить объявление</a>
+                <a href="{% url 'bboard:index' %}" class="nav-link"><i class="fas fa-home"></i> Главная</a>
+                <a href="{% url 'bboard:add' %}" class="nav-link add-btn"><i class="fas fa-plus-circle"></i> Добавить объявление</a>
             </nav>
         </div>
     </header>
@@ -27,9 +27,9 @@
         <aside class="sidebar">
             <h3><i class="fas fa-tags"></i> Рубрики</h3>
             <div class="rubric-list">
-                <a href="{% url 'index' %}" class="rubric-link">Все объявления</a>
+                <a href="{% url 'bboard:index' %}" class="rubric-link">Все объявления</a>
                 {% for rubric in rubrics %}
-                <a href="{% url 'by_rubric' rubric.pk %}" class="rubric-link">{{ rubric.name }}</a>
+                <a href="{% url 'bboard:by_rubric' rubric.pk %}" class="rubric-link">{{ rubric.name }}</a>
                 {% endfor %}
             </div>
 
@@ -58,7 +58,6 @@
     </footer>
 
     <script>
-        // Автоматическое скрытие сообщений через 5 секунд
         document.addEventListener('DOMContentLoaded', function() {
             setTimeout(function() {
                 var alerts = document.querySelectorAll('.alert');

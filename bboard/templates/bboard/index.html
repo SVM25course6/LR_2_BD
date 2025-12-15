@@ -62,7 +62,7 @@
             <div class="ad-price">
                 <i class="fas fa-tag"></i> Цена: <strong>{{ bb.price }} ₽</strong>
             </div>
-            <a href="#" class="btn-details">Подробнее <i class="fas fa-arrow-right"></i></a>
+            <a href="{% url 'bboard:bb_detail' bb.pk %}" class="btn-details">Подробнее <i class="fas fa-arrow-right"></i></a>
         </div>
     </div>
     {% endfor %}

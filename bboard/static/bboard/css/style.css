@@ -508,3 +508,88 @@ body {
         justify-content: center;
     }
 }
+
+/* Теги */
+.tags-list {
+    margin-top: 8px;
+}
+.tag-badge {
+    display: inline-block;
+    background: #e9ecef;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.9em;
+    margin-right: 6px;
+    margin-bottom: 4px;
+    color: #495057;
+}
+
+/* Форма */
+.bb-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+.bb-form .form-group {
+    margin-bottom: 1.2rem;
+}
+.bb-form label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+.bb-form input, .bb-form select, .bb-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.bb-form textarea {
+    height: 120px;
+}
+.tag-checkboxes label {
+    display: inline-block;
+    margin-right: 16px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* Кнопки */
+.btn-submit {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 12px;
+}
+.btn-submit:hover {
+    background: #218838;
+}
+.btn-cancel {
+    color: #6c757d;
+    text-decoration: none;
+    padding: 0.6rem 1.5rem;
+    border: 1px solid #6c757d;
+    border-radius: 4px;
+    display: inline-block;
+}
+.btn-cancel:hover {
+    background: #f8f9fa;
+}
+
+/* Ошибки */
+.error-box {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-top: 1.5rem;
+    border: 1px solid #f5c6cb;
+}
+.error-box ul {
+    margin: 0.5rem 0 0 0;
+    padding-left: 1.2rem;
+}
